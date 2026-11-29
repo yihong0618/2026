@@ -14,3 +14,4 @@ design-add-and-search-words-data-structure
 two-sum-ii-input-array-is-sorted
 snakes-and-ladders
 minimum-genetic-mutation
+average-of-levels-in-binary-tree
