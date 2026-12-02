@@ -16,3 +16,4 @@ snakes-and-ladders
 minimum-genetic-mutation
 average-of-levels-in-binary-tree
 sum-root-to-leaf-numbers
+factorial-trailing-zeroes
