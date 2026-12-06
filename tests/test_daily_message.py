@@ -111,10 +111,6 @@ def main():
         blog_article = run_component(
             "历史上的今天博客", get_up.get_blog_article_from_history
         )
-        history_today = run_component(
-            "今天选读",
-            get_up.get_classic_media_intro,
-        )
         leetcode = run_component("今日 LeetCode", get_up.get_daily_leetcode)
         city_info_result = run_component("今日城市", get_up.get_random_city)
         city_info = city_info_result[0] if city_info_result else ""
@@ -137,7 +133,6 @@ def main():
             day_of_year=day_of_year,
             year_progress=year_progress,
             running_info=running_info,
-            history_today=history_today,
             leetcode=leetcode,
             blog_article=blog_article,
             city_info=city_info,

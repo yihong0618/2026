@@ -39,8 +39,6 @@ GET_UP_MESSAGE_TEMPLATE = """今天的起床时间是--{get_up_time}。
 
 {running_info}
 
-{history_today}
-
 {city_info}
 
 {blog_article}
@@ -258,7 +256,6 @@ class GetUpMessageParts:
     day_of_year: int
     year_progress: str
     running_info: str
-    history_today: str
     leetcode: str
     blog_article: str
     city_info: str
@@ -271,7 +268,7 @@ class GetUpMessageParts:
             self.day_of_year,
             self.year_progress,
             self.running_info,
-            self.history_today,
+            "",  # Preserve the former reading slot for callers that unpack the tuple.
             self.leetcode,
             self.blog_article,
             self.city_info,
@@ -285,7 +282,6 @@ class GetUpMessageParts:
             day_of_year=self.day_of_year,
             year_progress=self.year_progress,
             running_info=self.running_info,
-            history_today=self.history_today,
             leetcode=self.leetcode,
             blog_article=self.blog_article,
             city_info=self.city_info,
@@ -3136,7 +3132,6 @@ def _build_get_up_message_parts(now=None):
         day_of_year=get_day_of_year(current_time),
         year_progress=get_year_progress(current_time),
         running_info=get_running_distance(),
-        history_today=get_classic_media_intro(),
         leetcode=get_daily_leetcode(),
         blog_article=blog_article,
         city_info=city_info,
