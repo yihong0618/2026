@@ -19,3 +19,4 @@ sum-root-to-leaf-numbers
 factorial-trailing-zeroes
 find-k-pairs-with-smallest-sums
 clone-graph
+find-peak-element
