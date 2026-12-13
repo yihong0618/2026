@@ -214,3 +214,4 @@ first-matching-character-from-both-ends
 modify-the-matrix
 thousand-separator
 valid-boomerang
+replace-all-digits-with-characters
