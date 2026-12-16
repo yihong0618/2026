@@ -24,3 +24,4 @@ binary-tree-zigzag-level-order-traversal
 best-time-to-buy-and-sell-stock-ii
 powx-n
 remove-duplicates-from-sorted-list-ii
+sqrtx
