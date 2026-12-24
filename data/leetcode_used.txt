@@ -220,3 +220,4 @@ alternating-digit-sum
 check-if-string-is-a-prefix-of-array
 patients-with-a-condition
 two-out-of-three
+find-the-array-concatenation-value
