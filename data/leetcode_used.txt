@@ -222,3 +222,4 @@ patients-with-a-condition
 two-out-of-three
 find-the-array-concatenation-value
 customer-placing-the-largest-number-of-orders
+toggle-light-bulbs
